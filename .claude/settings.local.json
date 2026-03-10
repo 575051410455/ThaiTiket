@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun --version)",
+      "Bash(node --version)",
+      "Bash(docker --version)",
+      "Bash(bun init -y)",
+      "Bash(bun create vite . --template react-ts)",
+      "Bash(bun add hono @hono/node-server drizzle-orm postgres zod bcryptjs jsonwebtoken qrcode sharp uuid)",
+      "Bash(bun add -d drizzle-kit @types/bcryptjs @types/jsonwebtoken @types/uuid @types/qrcode)",
+      "Bash(bun add @tanstack/react-router @tanstack/react-query zustand zod lucide-react tailwindcss @tailwindcss/vite clsx tailwind-merge)",
+      "Bash(bunx shadcn@latest add button card input label badge dialog dropdown-menu select separator sheet tabs textarea avatar scroll-area skeleton toast sonner --yes)",
+      "Bash(bunx shadcn@latest add button card input label badge dialog dropdown-menu select separator sheet tabs textarea avatar scroll-area skeleton sonner --yes)",
+      "Bash(docker compose up -d postgres)",
+      "Bash(docker info)",
+      "Bash(docker context ls)",
+      "Bash(docker context use default)",
+      "Bash(bunx drizzle-kit generate)",
+      "Bash(bunx drizzle-kit push)",
+      "Bash(bun run src/db/seed.ts)",
+      "Bash(timeout 5 bun run src/index.ts)",
+      "Bash(bun run build)",
+      "Bash(bun add class-variance-authority)",
+      "Bash(curl -s http://localhost:3001/api/events)",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/login -H \"Content-Type: application/json\" -d '{\"\"email\"\":\"\"user@thaiticket.com\"\",\"\"password\"\":\"\"password123\"\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(pkill -f \"bun run src/index.ts\")",
+      "Bash(pkill -f \"bun.*index.ts\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(pkill -f \"bun\")"
+    ]
+  }
+}
